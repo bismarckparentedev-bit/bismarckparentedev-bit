@@ -37,6 +37,10 @@ Todos funcionam no celular, têm tema claro e escuro e não precisam de instala�
 ![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
+### Currículo
+
+[Currículo completo](curriculo/README.md) · [PDF](curriculo/Curriculo_Bismarck_Parente_Rossetti_Segadilha.pdf) · [Versão diagramada](curriculo/Curriculo_Bismarck_Parente_Diagramado_Dev.pdf) · [Engenharia de Produção](curriculo/Curriculo_Bismarck_Parente_Rossetti_Segadilha_Eng_Producao.pdf)
+
 ### Contato
 
 Fale comigo pelo [portfólio](https://bismarckparentedev-bit.github.io/#contato) ou abra uma issue em qualquer repositório.
