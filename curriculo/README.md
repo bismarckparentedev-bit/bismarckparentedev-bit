@@ -10,7 +10,7 @@ Manaus, AM - Brasil | E-mail: bismarckparente.dev@gmail.com | LinkedIn: linkedin
 
 ## Resumo profissional
 
-Desenvolvedor Full Stack Pleno com cerca de 5 anos de experiência em desenvolvimento web e mobile, usando React, TypeScript, Node.js, NestJS, PostgreSQL, Docker e CI/CD. Participei do desenvolvimento de 6 sistemas de PD&I da Universidade do Estado do Amazonas (UEA) para indústrias do Polo Industrial de Manaus, como Flextronics, TPV e Sagemcom, do levantamento de requisitos ao deploy. Tenho vivência em Indústria 4.0: visão computacional e inteligência artificial aplicadas à inspeção, gêmeos digitais e simulação de processos. Sou graduado em Análise e Desenvolvimento de Sistemas (Estácio, 2026) e em Engenharia de Produção (UEA, 2026).
+Desenvolvedor Full Stack Pleno com cerca de 5 anos de experiência web e mobile (React, TypeScript, Node.js, NestJS, PostgreSQL, Docker, CI/CD). Atuação em 6 sistemas de PD&I da Universidade do Estado do Amazonas (UEA) para indústrias do Polo Industrial de Manaus, como Flextronics, TPV e Sagemcom. Vivência em Indústria 4.0: visão computacional e inteligência artificial aplicadas à inspeção, gêmeos digitais e simulação de processos. Graduado em Análise e Desenvolvimento de Sistemas e em Engenharia de Produção.
 
 ## Competências técnicas
 
