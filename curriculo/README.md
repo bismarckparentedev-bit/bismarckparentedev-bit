@@ -10,92 +10,66 @@ Manaus, AM - Brasil | E-mail: bismarckparente.dev@gmail.com | LinkedIn: linkedin
 
 ## Resumo profissional
 
-Desenvolvedor Full Stack Pleno com cerca de 5 anos de experiência web e mobile (React, TypeScript, Node.js, NestJS, PostgreSQL, Docker, CI/CD). Atuação em 6 sistemas de PD&I da Universidade do Estado do Amazonas (UEA) para indústrias do Polo Industrial de Manaus, como Flextronics, TPV e Sagemcom. Vivência em Indústria 4.0: visão computacional e inteligência artificial aplicadas à inspeção, gêmeos digitais e simulação de processos. Graduado em Análise e Desenvolvimento de Sistemas e em Engenharia de Produção.
-
-## Competências técnicas
-
-**Áreas de atuação:** desenvolvimento full stack (front-end e back-end), DevOps, Android, dados e IA aplicada (visão computacional)
-
-**Front-end:** React, TypeScript, JavaScript, HTML5, CSS3, Vite, dashboards e relatórios
-
-**Back-end:** Node.js, NestJS, APIs REST (RESTful), Clean Architecture, Prisma ORM, autenticação com JWT, documentação de APIs com Swagger (OpenAPI)
-
-**Banco de dados:** PostgreSQL, SQL, banco de dados relacional
-
-**Mobile:** Android, Capacitor, React Native
-
-**DevOps:** Docker, nginx, Linux, CI/CD (integração e entrega contínuas), deploy, Git, GitHub, GitLab
-
-**Qualidade:** testes automatizados, testes unitários com Jest, testes end-to-end (E2E) com Playwright e Detox, code review, correção de bugs, refatoração
-
-**Metodologias ágeis:** Scrum, Kanban
-
-**Indústria 4.0 e dados:** visão computacional, inteligência artificial aplicada, gêmeos digitais (Asset Administration Shell), simulação de processos com FlexSim, Power BI
+Desenvolvedor Full Stack Pleno com cerca de 5 anos de experiência web e mobile em React, TypeScript, Node.js, NestJS, Python/Django, PostgreSQL e Docker. Atuação em 6 sistemas de PD&I da UEA para indústrias do Polo Industrial de Manaus (Flextronics, TPV, Sagemcom), com +2,6% de produtividade na inspeção de PCBs com visão computacional e IA. Graduado em Análise e Desenvolvimento de Sistemas e em Engenharia de Produção.
 
 ## Experiência profissional
 
 ### Desenvolvedor Full Stack Pleno
-**CyberLabs - Universidade do Estado do Amazonas (UEA)**  
-*2023 - atual | Manaus, AM | Tempo integral, híbrido*
+**CyberLabs - Universidade do Estado do Amazonas (UEA) | 2023 - atual | Manaus, AM | Híbrido**
 
-Desenvolvo e mantenho sistemas corporativos web e mobile em projetos de PD&I com indústrias do Polo Industrial de Manaus, no front-end e no back-end, do levantamento de requisitos ao deploy.
-
-- Construo interfaces e fluxos operacionais em React e TypeScript (autenticação, cadastros, dashboards e relatórios) para sistemas de inspeção, gestão de EPIs e monitoramento de manufatura.
-- Desenvolvo APIs REST em Node.js e NestJS com Clean Architecture (use-cases e regras de negócio) e persistência em PostgreSQL via Prisma ORM.
+- Implementei o **FlexVision** (Flextronics), inspeção de PCBs com visão computacional e IA, em React/TypeScript, Python/Django REST, WebSocket, SQL Server, MinIO e Docker, integrado a CLP: +80 placas por turno (+2,6%).
+- Desenvolvi em React/TypeScript o front-end do **E-Safe** (Sagemcom): rastreia mais de 200 EPIs e equipamentos.
+- Desenvolvo APIs REST em Node.js e NestJS com Clean Architecture e PostgreSQL via Prisma ORM.
 - Desenvolvo aplicativos mobile para Android com Capacitor e React Native.
-- Escrevo testes automatizados e testes E2E com Playwright e Detox e investigo e corrijo bugs no front-end, no mobile e no back-end.
-- Refatoro e evoluo os sistemas conforme novos requisitos, em equipe que trabalha com Scrum e Kanban.
-- Faço o deploy e cuido da infraestrutura com Docker, nginx e pipelines de CI/CD no GitHub e no GitLab.
+- Escrevo testes automatizados e E2E com Playwright e Detox e corrijo bugs em front-end, mobile e back-end.
+- Faço o deploy com Docker, nginx e pipelines de CI/CD, em equipe que trabalha com Scrum e Kanban.
 
 ### Desenvolvedor Full Stack Júnior
-**CyberLabs (antigo LCE) - Universidade do Estado do Amazonas (UEA)**  
-*2021 - 2023 | Manaus, AM*
+**CyberLabs (antigo LCE) - Universidade do Estado do Amazonas (UEA) | 2021 - 2023 | Manaus, AM**
 
-- Desenvolvi o front-end e o back-end de sistemas web para projetos de PD&I com indústrias do Polo Industrial de Manaus.
-- Construí interfaces de monitoramento, cadastros e relatórios e as APIs que as atendem.
-- Implementei a geração de relatórios e documentos em PDF e corrigi bugs no front-end e no back-end.
+- Desenvolvi front-end em React e TypeScript e back-end em Node.js de sistemas web de PD&I com a indústria.
+- Construí interfaces de monitoramento, cadastros e relatórios, APIs REST e geração de documentos em PDF.
 
 ### Desenvolvedor de Processos - Simulação (Indústria 4.0)
-**HUB - Universidade do Estado do Amazonas (UEA)**  
-*04/2020 - 2021 | Manaus, AM*
+**HUB - Universidade do Estado do Amazonas (UEA) | 04/2020 - 2021 | Manaus, AM**
 
-- Modelei e simulei no FlexSim processos de manufatura do Polo Industrial de Manaus, aplicando princípios de Lean Manufacturing na análise, nos projetos Amazon Tape (fabricação de fitas adesivas) e Sensor I-4.0 (fábrica virtual baseada em digital twin).
-- Desenvolvi interfaces de usuário no FlexSim para parametrizar a simulação de uma linha SMT e para monitorar e controlar um ambiente físico (digital twin).
-- Publiquei os resultados em 2 artigos de periódico e 2 trabalhos completos no ENEGEP.
-
-## Projetos de PD&I
-
-- **FlexVision** (Flextronics da Amazônia): desenvolvi o front-end do sistema de inspeção visual de placas eletrônicas com visão computacional e inteligência artificial, que aumentou a produtividade da inspeção (mais placas inspecionadas).
-- **E-Safe** (Sagemcom): desenvolvi o front-end do sistema de gestão de EPIs e de proteção contra descargas eletrostáticas (ESD), que promoveu a rastreabilidade dos equipamentos da empresa.
-- **Prometheus**: desenvolvi o front-end e o back-end do sistema que digitaliza o registro de testes de placas eletrônicas.
-- **AASistant** (TPV): construí o front-end da plataforma de gêmeos digitais baseada em Asset Administration Shells.
-- **Starship** (TPV): construí o front-end de monitoramento do laboratório de manufatura avançada.
-- **Type-C**: construí o front-end do emulador de testes para o padrão USB-C.
-- **Denken**: atuei como monitor no programa de capacitação em Inteligência Artificial e Transformação Digital.
+- Simulei no FlexSim a fabricação de fitas adesivas com Lean Manufacturing: lead time −42% no cenário simulado.
+- Desenvolvi interfaces no FlexSim para parametrizar a simulação de uma linha SMT e controlar um ambiente físico.
 
 ## Formação acadêmica
 
 ### Tecnologia em Análise e Desenvolvimento de Sistemas
-**Universidade Estácio de Sá (Estácio)**  
-*07/2024 - 2026 | Graduação concluída em 2026*
+**Universidade Estácio de Sá | 07/2024 - 2026 (concluído)**
 
 ### Bacharelado em Engenharia de Produção
-**Universidade do Estado do Amazonas (UEA)**  
-*2018 - 2026 | Graduação concluída em 2026*
+**Universidade do Estado do Amazonas (UEA) | 2018 - 2026 (concluído)**
 
-## Publicações
+TCC: FlexVision, inspeção automatizada de PCBs com visão computacional e IA (controle da qualidade, Indústria 4.0).
 
-- Representação de uma fábrica virtual baseada em digital twin: implementação em uma plataforma industrial. *Brazilian Journal of Development*, v. 9, p. 29317-29340, 2023.
-- Análise e modelagem computacional do processo de manufatura de fitas adesivas em uma empresa do Polo Industrial de Manaus. *Sistemas & Gestão*, v. 17, p. 53-69, 2022.
-- Interface do usuário para simular os parâmetros de uma linha SMT: aplicação no software FlexSim. ENEGEP 2023 - Encontro Nacional de Engenharia de Produção, Fortaleza, CE.
-- Utilização da interface gráfica de usuário no FlexSim para monitoramento e controle de um ambiente físico: um estudo de caso. ENEGEP 2023 - Encontro Nacional de Engenharia de Produção, Fortaleza, CE.
+## Competências técnicas
 
-## Atividades complementares
+**Front-end:** React, TypeScript, JavaScript, HTML5, CSS3, Vite, dashboards e relatórios
 
-- **Novare Consultoria** (empresa júnior, UEA): participação em projetos de consultoria.
-- **AIESEC**: voluntário global em Corrientes, Argentina, no projeto Pachamama da ONG Generar, de educação ambiental sobre mudanças climáticas.
-- **Extensão universitária** (UEA): otimização de aeronaves universitárias; produção e coleta de brinquedos para crianças.
+**Back-end:** Node.js, NestJS, Python, Django REST Framework, APIs REST, WebSocket, JWT, Swagger (OpenAPI)
 
-## Idiomas
+**Dados e arquitetura:** PostgreSQL, SQL Server, SQL, Prisma ORM, MinIO, Power BI, Clean Architecture
 
-Português: nativo | Inglês: básico | Espanhol: básico
+**Mobile e DevOps:** Android, Capacitor, React Native, Docker, nginx, Linux, CI/CD, Git, GitHub, GitLab
+
+**Qualidade e métodos ágeis:** testes automatizados, Jest, testes E2E (Playwright, Detox), code review, Scrum, Kanban
+
+**Indústria 4.0:** visão computacional, OpenCV, IA aplicada, integração com CLP, gêmeos digitais, FlexSim
+
+## Projetos de PD&I
+
+- Desenvolvi em React e NestJS o front-end e o back-end do **Prometheus**, registro digital de testes de placas.
+- Construí em React/TypeScript os front-ends do **AASistant** e do **Starship** (TPV) e do **Type-C** (testes USB-C).
+- Atuei como monitor no **Denken**, programa de capacitação em Inteligência Artificial e Transformação Digital.
+
+## Informações adicionais
+
+**Publicações:** 2 artigos em periódicos e 2 trabalhos completos no ENEGEP (2022-2023).
+
+**Atividades:** Novare Consultoria (empresa júnior da UEA), AIESEC (voluntário na Argentina) e extensão universitária.
+
+**Idiomas:** Português nativo, inglês básico, espanhol básico.
